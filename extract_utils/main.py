@@ -19,6 +19,8 @@ from extract_utils.postprocess import PostprocessCtx
 from extract_utils.source import Source, SourceCtx, create_source
 from extract_utils.tools import android_root
 from extract_utils.utils import (
+import utils.transport
+import utils.session
     Color,
     color_print,
     get_module_attr,
